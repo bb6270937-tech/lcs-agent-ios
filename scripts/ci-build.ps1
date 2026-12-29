@@ -1,4 +1,4 @@
-# 一条命令：建仓库 → 推代码 → 触发 Actions → 等结果 → 拉 IPA
+﻿# 一条命令：建仓库 → 推代码 → 触发 Actions → 等结果 → 拉 IPA
 #
 # 前置：gh 已登录（gh auth login）
 # 用法：
